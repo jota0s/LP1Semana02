@@ -1,4 +1,6 @@
 ﻿using System;
+using System.Diagnostics.Contracts;
+using System.Security.Cryptography;
 
 namespace TempConvert
 {
@@ -12,7 +14,20 @@ namespace TempConvert
             double d =double.Parse(temperature);
 
             Console.Write("Unit(C/F) :");
-            string origem = Console.ReadLine();
+            string r = Console.ReadLine();
+            
+
+            switch (conversão)
+            {
+                case valor1:
+                     r = C x 1.8 +32;
+                     break;
+
+                case valor2:   
+                     C = (F - 32)/1.8;
+                     break  
+                     
+            }
 
 
         }
